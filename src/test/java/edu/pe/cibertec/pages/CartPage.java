@@ -55,6 +55,25 @@ public class CartPage {
         }
     }
 
+    public void clickProceedPay() {
+        WebElement proceedpay = wait.until(ExpectedConditions.elementToBeClickable(
+                AppiumBy.xpath("//android.widget.TextView[@text=\"Proceder al Pago\"]")
+        ));
+        proceedpay.click();
+    }
+
+    public boolean tryCheckoutwithEmptyCart(){
+        try{
+            WebElement titulo = wait.until(
+                    ExpectedConditions.visibilityOfElementLocated(
+                            AppiumBy.xpath("//android.widget.TextView[@text=\"Carrito de Compras\"]")
+                    ));
+            return  titulo.isDisplayed();
+        } catch (Exception e){
+            return false;
+        }
+    }
+
     public  void clickBack(){
         WebElement backButton =  wait.until(
                 ExpectedConditions.visibilityOfElementLocated(

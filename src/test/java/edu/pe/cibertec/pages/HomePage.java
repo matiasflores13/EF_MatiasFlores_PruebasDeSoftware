@@ -62,12 +62,20 @@ public class HomePage {
         carTab.click();
     }
 
+    public void clickCatalogTab(){
+        WebElement catalogTab = wait.until(ExpectedConditions.elementToBeClickable(
+                AppiumBy.xpath("//android.widget.TextView[@text=\"Inicio\"]")
+        ));
+        catalogTab.click();
+    }
+
     public void clickProfileTab() {
         WebElement profileTab = wait.until(ExpectedConditions.elementToBeClickable(
                 AppiumBy.xpath("//android.widget.TextView[@text=\"Perfil\"]")
         ));
         profileTab.click();
     }
+
 
     public void clickFIlter(String filterName){
         WebElement filter = wait.until(ExpectedConditions.elementToBeClickable((AppiumBy.xpath("//android.widget.TextView[@text=\"Todos\"]"))));

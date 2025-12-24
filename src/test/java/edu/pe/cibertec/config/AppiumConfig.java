@@ -20,8 +20,8 @@ public class AppiumConfig {
     }
     private static void initilizeDriver(){
         UiAutomator2Options options = new UiAutomator2Options()
-                .setDeviceName("emulator-5554")
-                .setApp("C:\\appium-test\\apk\\shooping-cart-appium-demo.apk")
+                .setDeviceName("APEYCP2C27201858")
+                .setApp("C:\\Users\\matia\\OneDrive\\Desktop\\apks\\Semana 6\\shooping-cart-appium-demo.apk")
                 .setAutomationName("UiAutomator2")
                 .setNoReset(false);
         try{

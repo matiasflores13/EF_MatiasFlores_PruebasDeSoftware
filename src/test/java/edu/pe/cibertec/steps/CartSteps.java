@@ -97,7 +97,4 @@ public class CartSteps {
         boolean carritoVacio = cartPage.isCartEmpty();
         Assertions.assertTrue(carritoVacio, "Carrito no esta vacio");
     }
-
-
-
 }
